@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campo Minado</title>
+    <link rel="stylesheet" href="Campostyles.css">
+    <script src="campo.js" defer></script>
+</head>
+
+<body>
+
+    <a href="menu.html" class="botaopravoltar">&lt;-- Menu</a>
+
+    <h1 class="title">Campo Minado</h1>
+    <p class="jogador" id="nome-jogador"></p>
+
+    <div class="botoes">
+        <button class="botaofacil" type="button">Fácil</button>
+        <button class="botaomedio" type="button">Médio</button>
+        <button class="botaodificil" type="button">Difícil</button>
+
+        <button class="botaostart" type="button">Start</button>
+        <button class="botaotrapaca" type="button"><b>Trapaça</b></button>
+        <button class="botaorivotril" type="button"><b>Rivotril</b></button>
+
+        <button class="reiniciar" type="button" title="Reiniciar">🔄</button>
+        <button class="fimdejogo" type="button" title="Encerrar jogo">⏹</button>
+    </div>
+
+    <div class="cronometro"><b>00:00</b></div>
+
+    <div class="campo">
+        <div class="quadrado-topo">
+
+            <div class="quadrado1" id="mensagem">Escolha a dificuldade e clique em Start</div>
+
+            <div class="quadrados-laterais">
+                <div class="quadrado-esquerda" id="tabuleiro"></div>
+
+                <div class="quadrado-direita">
+                    <p>Histórico</p>
+                    <ul id="lista-historico"></ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
